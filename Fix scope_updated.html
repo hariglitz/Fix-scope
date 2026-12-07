@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FixScope Home Inspection in Chennai | Defect Report with Repair Costs</title>
+<style>
+:root{
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f7f5f0;--surface:#fff;--text:#18242a;--muted:#55656b;--line:#e1ddd2;--accent:#b4501f;--on-accent:#fff;
+  --hero:#0f1c22;--hero-text:#f3efe6;--hero-muted:#b4c2c7;--hero-accent:#f0925a;--band:#efeadf;color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121a1d;--surface:#1b2528;--text:#ece9e2;--muted:#a2b0b5;--line:#2c383c;--accent:#e0804a;--on-accent:#1a1208;--band:#172023;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121a1d;--surface:#1b2528;--text:#ece9e2;--muted:#a2b0b5;--line:#2c383c;--accent:#e0804a;--on-accent:#1a1208;--band:#172023;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,6vw,3.6rem)}h2{font-size:clamp(1.5rem,4vw,2.2rem)}h3{font-size:1.1rem}
+p{margin:0 0 1em}a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.banner{background:var(--accent);color:var(--on-accent);text-align:center;font-size:.85rem;padding:6px 12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;max-width:1060px;margin:0 auto}
+.logo{font-family:Georgia,serif;font-weight:700;font-size:1.25rem;text-decoration:none}.logo span{color:var(--accent)}
+.links{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:flex-end}
+.links a.l{color:var(--muted);text-decoration:none;font-size:.93rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600;border:0;cursor:pointer;font-size:1rem;text-align:center}
+.btn.sm{padding:8px 16px}.btn.ghost{background:transparent;color:inherit;border:1px solid var(--line)}
+.hero{background:var(--hero);color:var(--hero-text);padding:64px 0}
+.hero .grid{display:grid;gap:32px;grid-template-columns:1.2fr .8fr;align-items:center}
+.hero p.lead{color:var(--hero-muted);font-size:1.1rem;max-width:560px}
+.eyebrow{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:10px}
+.hero .eyebrow{color:var(--hero-accent)}
+.price{display:inline-flex;align-items:baseline;gap:8px;margin:8px 0 20px;font-size:1.05rem}.price b{font-family:Georgia,serif;font-size:2rem;color:var(--hero-accent)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}.hero .btn.ghost{border-color:#3a4a50}
+.panel{background:#18282f;border:1px solid #2c3d44;border-radius:14px;padding:22px}
+.panel h3{margin-bottom:12px}.panel ul{list-style:none;padding:0;margin:0}
+.panel li{padding:8px 0 8px 28px;position:relative;color:var(--hero-muted);font-size:.95rem;border-bottom:1px solid #243940}
+.panel li:last-child{border:0}.panel li::before{content:"✓";position:absolute;left:0;color:var(--hero-accent);font-weight:700}
+.trust{background:var(--band);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;padding-top:18px;padding-bottom:18px;font-size:.92rem}
+.trust div{display:flex;gap:8px;align-items:center}.trust i{font-style:normal;color:var(--accent);font-weight:700}
+section{padding:56px 0}.alt{background:var(--band)}
+.sub{color:var(--muted);max-width:620px}
+.grid3{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card p{color:var(--muted);font-size:.95rem;margin:0}
+.num{display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--on-accent);align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:0 18px}
+summary{cursor:pointer;padding:14px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1}details[open] summary::after{content:"–"}
+details p,details ul{color:var(--muted);font-size:.95rem;margin:0 0 14px}details ul{padding-left:20px}
+.pk{position:relative}.pk.hot{border:2px solid var(--accent)}
+.tagc{position:absolute;top:-12px;right:16px;background:var(--accent);color:var(--on-accent);font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:99px}
+.amt{font-family:Georgia,serif;font-size:1.9rem;font-weight:700}.amt small{font-family:inherit;font-size:.85rem;color:var(--muted);font-weight:400}
+.pk ul{padding-left:18px;color:var(--muted);font-size:.93rem;margin:12px 0 18px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;background:var(--surface);font-size:.92rem}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--band);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.pill{padding:2px 10px;border-radius:99px;font-size:.76rem;font-weight:700;border:1px solid var(--line)}
+.c{color:#c0392b}.h{color:var(--accent)}.m{color:#a07d00}
+form{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+label{font-size:.85rem;color:var(--muted);display:block;margin-bottom:4px}
+input,select{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font-size:1rem}
+.full{grid-column:1/-1}.note{font-size:.85rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.88rem}
+@media(max-width:760px){.hero .grid{grid-template-columns:1fr}.links a.l{display:none}}
+</style>
+</head>
+<body>
+<div class="banner">Test site: prices and sample figures are placeholders</div>
+<header><div class="nav">
+  <a class="logo" href="#top">Fix<span>Scope</span></a>
+  <div class="links"><a class="l" href="#included">What’s checked</a><a class="l" href="#how">How it works</a><a class="l" href="#packages">Packages</a><a class="l" href="#report">Sample report</a><a class="l" href="#faq">FAQ</a><a class="btn sm" href="#book">Book inspection</a></div>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap grid">
+  <div>
+    <div class="eyebrow">Home inspection · Chennai</div>
+    <h1>Don’t buy or renovate on looks alone.</h1>
+    <p class="lead">Before you pay lakhs for a flat or house, get a room-by-room inspection of its structure, damp, plumbing and electrics, with photos and a repair cost estimate you can use to negotiate.</p>
+    <div class="price">Starting at <b>₹3,500</b> per property</div>
+    <div class="cta"><a class="btn" href="#book">Book an inspection</a><a class="btn ghost" href="#report">See a sample report</a></div>
+  </div>
+  <div class="panel"><h3>Every inspection includes</h3><ul>
+    <li>Room-by-room defect checklist</li><li>Moisture readings on damp-prone walls</li><li>Electrical safety and earthing check</li><li>Plumbing flow and drainage test</li><li>Digital report with photos and severity ratings</li><li>Repair scope and cost range</li></ul></div>
+</div></div>
+<div class="trust"><div class="wrap">
+  <div><i>●</i> Photo-backed digital report</div><div><i>●</i> Repair cost estimate included</div><div><i>●</i> Backed by TAD Architects</div><div><i>●</i> Book online in a minute</div>
+</div></div>
+
+<section id="included"><div class="wrap">
+  <div class="eyebrow">What’s checked</div><h2>A checklist that follows the property, room by room</h2>
+  <p class="sub">Tap a category to see what we look at.</p>
+  <details open><summary>Structure and cracks</summary><ul><li>Crack width, direction and location on walls, beams and slabs</li><li>Hollow or spalling plaster, exposed rebar</li><li>Sagging, settlement and wall alignment</li></ul></details>
+  <details><summary>Damp, leakage and waterproofing</summary><ul><li>Moisture-meter readings on bathroom, kitchen and external walls</li><li>Terrace slope, drainage and waterproofing condition</li><li>Seepage stains, efflorescence and peeling paint</li></ul></details>
+  <details><summary>Plumbing and sanitary</summary><ul><li>Water pressure at taps and showers</li><li>Drainage speed, traps and visible pipe leaks</li><li>Overhead tank, sump and fittings</li></ul></details>
+  <details><summary>Electrical</summary><ul><li>Distribution board, earthing, MCB and RCCB</li><li>Loose, burnt or overloaded points</li><li>Wiring condition, fans and lights</li></ul></details>
+  <details><summary>Doors, windows and carpentry</summary><ul><li>Frames, hinges, locks and sealing</li><li>Warping, termite signs and glass condition</li></ul></details>
+  <details><summary>Flooring, walls and finishes</summary><ul><li>Hollow or cracked tiles and uneven floors</li><li>Paint condition and ceiling stains</li></ul></details>
+  <details><summary>Kitchen, bathrooms and common areas</summary><ul><li>Fittings, counters, ventilation and exhausts</li><li>Parking, staircase, lift and compound where accessible</li></ul></details>
+</div></section>
+
+<section id="how" class="alt"><div class="wrap">
+  <div class="eyebrow">How it works</div><h2>From booking to report in three steps</h2>
+  <div class="grid3">
+    <div class="card"><div class="num">1</div><h3>Book online</h3><p>Share the address, property type and a convenient time. We confirm by call or WhatsApp.</p></div>
+    <div class="card"><div class="num">2</div><h3>We inspect on site</h3><p>An engineer visits, tests each area and photographs every defect.</p></div>
+    <div class="card"><div class="num">3</div><h3>Get your report</h3><p>Receive a digital report with severity ratings and a repair cost range, usually within 48 hours.</p></div>
+  </div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <div class="eyebrow">Packages</div><h2>Pick the level of detail you need</h2>
+  <div class="grid3">
+    <div class="card pk"><h3>Basic</h3><div class="amt">₹3,500 <small>/ property</small></div><ul><li>Visual inspection and photos</li><li>Defect list with ratings</li><li>Cost range summary</li></ul><a class="btn ghost" style="width:100%" href="#book">Choose Basic</a></div>
+    <div class="card pk hot"><span class="tagc">Most popular</span><h3>Full report</h3><div class="amt">₹7,500 <small>/ property</small></div><ul><li>Everything in Basic</li><li>Moisture and electrical checks</li><li>Line-item scope and budget</li><li>Negotiation note</li></ul><a class="btn" style="width:100%" href="#book">Choose Full</a></div>
+    <div class="card pk"><h3>Inspect + renovate</h3><div class="amt">Custom <small>quote</small></div><ul><li>Full report</li><li>Design by TAD Architects</li><li>Vendor coordination and cost control</li></ul><a class="btn ghost" style="width:100%" href="#book">Ask for a quote</a></div>
+  </div>
+  <p class="note" style="margin-top:14px">Placeholder prices for testing. Final pricing depends on property size and location.</p>
+</div></section>
+
+<section id="report" class="alt"><div class="wrap">
+  <div class="eyebrow">Sample report</div><h2>What you’ll receive</h2>
+  <p class="sub">Illustrative figures for a 2BHK resale flat. Not real data.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Ref</th><th>Location</th><th>Defect</th><th>Rating</th><th>Scope</th><th>Est. (₹)</th></tr></thead>
+    <tbody>
+      <tr><td>E1</td><td>DB panel</td><td>No RCCB or earthing</td><td><span class="pill c">Critical</span></td><td>Install RCCB, earthing</td><td>8,000–12,000</td></tr>
+      <tr><td>D1</td><td>Bathroom 1</td><td>Seepage to adjoining wall</td><td><span class="pill h">High</span></td><td>Redo waterproofing, retile</td><td>35,000–50,000</td></tr>
+      <tr><td>S1</td><td>Bedroom 2</td><td>Diagonal hairline crack</td><td><span class="pill m">Medium</span></td><td>Crack repair, repaint</td><td>6,000–9,000</td></tr>
+      <tr><td>F1</td><td>Living room</td><td>Hollow tiles, 6 spots</td><td><span class="pill">Low</span></td><td>Relay tiles</td><td>5,000–8,000</td></tr>
+    </tbody></table></div>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <div class="eyebrow">Book an inspection</div><h2>Tell us about the property</h2>
+  <p class="sub">Fill in the details and send them to us on WhatsApp or email. We’ll confirm a time within one working day.</p>
+  <form id="f" onsubmit="return false">
+    <div><label for="n">Your name</label><input id="n" autocomplete="name"></div>
+    <div><label for="p">Phone</label><input id="p" type="tel" autocomplete="tel"></div>
+    <div><label for="t">Property type</label><select id="t"><option>Apartment</option><option>Independent house</option><option>Villa</option><option>Commercial</option></select></div>
+    <div><label for="a">Area (sq ft)</label><input id="a" type="number" min="100" placeholder="e.g. 1000"></div>
+    <div><label for="l">Locality in Chennai</label><input id="l" placeholder="e.g. Velachery"></div>
+    <div><label for="k">Package</label><select id="k"><option>Basic</option><option selected>Full report</option><option>Inspect + renovate</option></select></div>
+    <div class="full"><label for="d">Preferred date</label><input id="d" type="date"></div>
+    <div class="full cta"><a class="btn" id="wa" href="#" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn ghost" id="em" href="#">Send by email</a></div>
+  </form>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap">
+  <div class="eyebrow">FAQ</div><h2>Common questions</h2>
+  <details><summary>How long does an inspection take?</summary><p>Most apartments take about two to three hours on site. Larger houses take longer.</p></details>
+  <details><summary>Do I need to be there?</summary><p>No. We only need access to the property. You can join if you wish, or send the owner or agent.</p></details>
+  <details><summary>Is this a structural stability certificate?</summary><p>No. It is a visual, non-destructive inspection. If we notice a structural concern, we recommend a structural engineer’s opinion.</p></details>
+  <details><summary>Can the report help me negotiate?</summary><p>Yes. The repair cost range and severity ratings give you facts to discuss price with the seller.</p></details>
+  <details><summary>Can you also do the repairs?</summary><p>Through our partner TAD Architects, we can scope, design and coordinate the repair or renovation work.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>FixScope</b>, in partnership with TAD Architects · Chennai<br>
+  <a href="mailto:hariharan@tadarchitects.com">hariharan@tadarchitects.com</a> · <a href="tel:+918870888492">+91 88708 88492</a></p>
+  <p>Inspections are visual and non-destructive and are not a structural stability certificate. Estimates are indicative and vary with site conditions and contractor rates.</p>
+</div></footer>
+
+<script>
+(function(){
+  var ids=['n','p','t','a','l','k','d'];
+  function msg(){
+    var v={};ids.forEach(function(i){v[i]=document.getElementById(i).value.trim()});
+    return 'Hi FixScope, I’d like to book a home inspection.\n'+
+      'Name: '+(v.n||'-')+'\nPhone: '+(v.p||'-')+'\nProperty: '+v.t+', '+(v.a?v.a+' sq ft':'size not given')+
+      '\nLocality: '+(v.l||'-')+'\nPackage: '+v.k+'\nPreferred date: '+(v.d||'-');
+  }
+  function update(){
+    var m=encodeURIComponent(msg());
+    document.getElementById('wa').href='https://wa.me/918870888492?text='+m;
+    document.getElementById('em').href='mailto:hariharan@tadarchitects.com?subject='+encodeURIComponent('Home inspection booking')+'&body='+m;
+  }
+  ids.forEach(function(i){var e=document.getElementById(i);e.addEventListener('input',update);e.addEventListener('change',update)});
+  update();
+})();
+</script>
+</body>
+</html>
